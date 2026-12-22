@@ -1,6 +1,6 @@
 # JP Burguer — Cardápio Digital
 
-Cardápio digital interativo da **JP Burguer** ("O melhor que tá tendo"). O cliente monta o pedido pelo celular, escolhe adicionais, revisa o carrinho e envia o pedido pronto pelo **WhatsApp**.
+Cardápio digital interativo da **JP Burguer**. O cliente monta o pedido pelo celular, escolhe adicionais, revisa o carrinho e envia o pedido pronto pelo **WhatsApp**.
 HTML, CSS e JavaScript puro, *mobile first*, sem backend e sem dependências.
 
 ## Funcionalidades
@@ -15,21 +15,6 @@ HTML, CSS e JavaScript puro, *mobile first*, sem backend e sem dependências.
 ## Configurado
 - WhatsApp: +55 81 9361-4736 (`js/config.js` → `whatsappNumber`)
 - Horários: segunda fechado · terça a quinta 18:30–23:00 · sexta a domingo 18:00–23:00
-
-## ⚠️ Antes de publicar
-No `index.html`, troque **`SEU-USUARIO`** pelo seu usuário do GitHub nas tags `og:url` e `og:image`. Sem isso, a prévia do link não aparece.
-
-## ⚠️ Pendências com o cliente
-| Item | Arquivo |
-|---|---|
-| Formas de pagamento aceitas | `js/config.js` → `paymentMethods` |
-| Agendamento deve existir no site? | `js/config.js` → `scheduling.enabled` |
-| Faz entrega? Taxa fixa, por bairro ou a combinar? | `js/config.js` → `orderTypes`, `delivery` |
-| Composição do "Combo Simples" (5 hambúrguer por R$ 44,00?) | `js/products.js` |
-| Combos 3Queijos / Duplo Coalheeg / Duplo Cheddar incluem batata e refrigerante? | `js/products.js` |
-| Descrição do Cachorro Quente e da Coxinha; sabores de refrigerante | `js/products.js` |
-| Em quais itens os adicionais (R$ 2,00) são permitidos | `js/products.js` |
-| Fotos reais dos produtos (sem foto, o site usa o logo) | `assets/images/` + campo `image` |
 
 ## Estrutura
 ```
@@ -50,14 +35,3 @@ No `index.html`, troque **`SEU-USUARIO`** pelo seu usuário do GitHub nas tags `
     ├── images/           # logo.webp, og-image.jpg
     └── icons/            # favicons
 ```
-
-## Rodar localmente
-VS Code → botão direito no `index.html` → **Open with Live Server**.
-
-## Publicar (GitHub Pages)
-```bash
-git add .
-git commit -m "feat: pagamento, número do pedido, meus dados e prévia do link"
-git push
-```
-**Settings → Pages → Deploy from a branch → `main` / `(root)`**.
