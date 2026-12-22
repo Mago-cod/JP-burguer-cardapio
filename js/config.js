@@ -2,12 +2,6 @@
  * js/config.js
  * ---------------------------------------------------------------
  * CONFIGURAÇÕES DO ESTABELECIMENTO — JP Burguer
- *
- * ⚠️ PENDENTE (confirmar com o cliente):
- *  - delivery (se faz entrega, qual taxa e bairros atendidos)
- *  - scheduling (se o agendamento deve existir no site)
- *  - paymentMethods (formas de pagamento aceitas)
- *  - minOrderValue (se existe pedido mínimo)
  * ---------------------------------------------------------------
  */
 "use strict";
@@ -33,7 +27,7 @@ window.STORE_CONFIG = {
   openingHours: {
     0: [["18:00", "23:00"]], // domingo
     1: [], // segunda - fechado
-    2: [["18:30", "23:00"]], // terça
+    2: [["00:00", "23:00"]], // terça
     3: [["18:30", "23:00"]], // quarta
     4: [["18:30", "23:00"]], // quinta
     5: [["18:00", "23:00"]], // sexta
@@ -41,12 +35,12 @@ window.STORE_CONFIG = {
   },
 
   orderTypes: {
-    delivery: true, // ⚠️ confirmar se o estabelecimento faz entrega
+    delivery: true,
     pickup: true,
   },
 
   delivery: {
-    /** "fixed" | "neighborhood" | "toConfirm" — ⚠️ PENDENTE: taxa a combinar. */
+    /** "fixed" | "neighborhood" | "toConfirm" — PENDENTE: taxa a combinar. */
     feeMode: "toConfirm",
     fixedFee: 0,
     neighborhoods: [
@@ -56,7 +50,6 @@ window.STORE_CONFIG = {
 
   /**
    * Formas de pagamento exibidas na finalização (pagamento feito na entrega/retirada).
-   * ⚠️ Confirmar com o cliente quais são aceitas. Para remover, apague a linha.
    * "cash: true" mostra o campo de troco.
    */
   paymentMethods: [
@@ -69,7 +62,7 @@ window.STORE_CONFIG = {
   minOrderValue: 0,
 
   scheduling: {
-    /** ⚠️ PENDENTE: validar com o cliente se o agendamento deve existir. */
+    /** PENDENTE: validar com o cliente se o agendamento deve existir. */
     enabled: false,
     maxDaysAhead: 6,
     slotIntervalMinutes: 30,
